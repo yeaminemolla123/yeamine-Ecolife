@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>পণ্যসমূহ - EcoLife</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="icon" type="image/x-icon" href="header image.png" class="titleimage">
+  <style>
+    .section-title {
+      color: #2a7a2a;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+    .product-card img {
+      height: 200px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+    .pricing-table th, .pricing-table td {
+      text-align: center;
+    }
+    .filter-form input, .filter-form select {
+      margin-bottom: 15px;
+    }
+    footer {
+      background: #2a7a2a;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="header image.png" alt="EcoLife লোগো" width="40" height="40" class="me-2" />
+        EcoLife
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">হোম</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">আমাদের সম্পর্কে</a></li>
+          <li class="nav-item"><a class="nav-link active" href="product.html">পণ্যসমূহ</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">ব্লগ</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact is.html">যোগাযোগ</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Section: Product Categories -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title">পণ্যের ক্যাটাগরি</h2>
+      <div class="row text-center">
+        <div class="col-md-3">
+          <h5>🍽️ রান্নাঘর</h5>
+        </div>
+        <div class="col-md-3">
+          <h5>🛁 বাথরুম</h5>
+        </div>
+        <div class="col-md-3">
+          <h5>🖥️ অফিস</h5>
+        </div>
+        <div class="col-md-3">
+          <h5>🌳 আউটডোর</h5>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: Featured Products -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="section-title">নির্বাচিত পণ্য</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card product-card shadow-sm">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoZDLobgOWsEdWduLgXlMJDccYtYFePzhICQ&s" class="card-img-top" alt="পণ্য ১" />
+            <div class="card-body">
+              <h5 class="card-title">বাঁশের কাঁটা চামচ সেট</h5>
+              <p class="card-text">একটি প্রাকৃতিক ও টেকসই বিকল্প আপনার রান্নার জন্য।</p>
+              <strong>৳ ৪৫০</strong>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card product-card shadow-sm">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGZHEXAYiHpUuzytrY1y2DZZrnvXj1SKQywg&s" class="card-img-top" alt="পণ্য ২" />
+            <div class="card-body">
+              <h5 class="card-title">পুনঃব্যবহারযোগ্য ক্লিনিং কাপড়</h5>
+              <p class="card-text">বাথরুম ও ঘরের জন্য আদর্শ পরিবেশবান্ধব সমাধান।</p>
+              <strong>৳ ২০০</strong>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card product-card shadow-sm">
+            <img src=" https://static.vecteezy.com/system/resources/previews/050/503/186/non_2x/solar-powered-street-light-with-trees-in-the-background-photo.jpeg" class="card-img-top" alt="পণ্য ৩" />
+            <div class="card-body">
+              <h5 class="card-title">সোলার পাওয়ারড লাইট</h5>
+              <p class="card-text">আপনার বাগান বা আউটডোরের জন্য একদম পারফেক্ট।</p>
+              <strong>৳ ৮৫০</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: Pricing Table -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title">দাম তুলনা চার্ট</h2>
+      <div class="table-responsive">
+        <table class="table table-bordered pricing-table">
+          <thead class="table-success">
+            <tr>
+              <th>পণ্য</th>
+              <th>মূল্য</th>
+              <th>ক্যাটাগরি</th>
+              <th>স্টক</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>বাঁশের কাঁটা চামচ</td>
+              <td>৳ ৪৫০</td>
+              <td>রান্নাঘর</td>
+              <td>স্টকে আছে</td>
+            </tr>
+            <tr>
+              <td>ক্লিনিং কাপড়</td>
+              <td>৳ ২০০</td>
+              <td>বাথরুম</td>
+              <td>স্টকে আছে</td>
+            </tr>
+            <tr>
+              <td>সোলার লাইট</td>
+              <td>৳ ৮৫০</td>
+              <td>আউটডোর</td>
+              <td>কম স্টক</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Search -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="section-title">পণ্য অনুসন্ধান / ফিল্টার করুন</h2>
+      <form class="row g-3 filter-form">
+        <div class="col-md-4">
+          <input type="text" class="form-control" placeholder="পণ্যের নাম লিখুন..." />
+        </div>
+        <div class="col-md-4">
+          <select class="form-select">
+            <option selected>ক্যাটাগরি নির্বাচন করুন</option>
+            <option>রান্নাঘর</option>
+            <option>বাথরুম</option>
+            <option>অফিস</option>
+            <option>আউটডোর</option>
+          </select>
+        </div>
+        <div class="col-md-4">
+          <button type="submit" class="btn btn-success w-100">সার্চ করুন</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Section Download  -->
+  <section class="py-5 bg-success text-white text-center">
+    <div class="container">
+      <h2>সম্পূর্ণ ক্যাটালগ ডাউনলোড করুন</h2>
+      <p class="mb-4">আমাদের সব পণ্যের বিস্তারিত তথ্যসহ একটি ক্যাটালগ পিডিএফ আকারে পাওয়া যাবে।</p>
+      <a href="catalog/ecolife-catalog.pdf" class="btn btn-light btn-lg" download>📄 ক্যাটালগ ডাউনলোড</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2024 EcoLife. সকল অধিকার সংরক্ষিত।</p>
+  </footer>
+
+  <script>
+    // Page loaded message
+document.addEventListener("DOMContentLoaded", function () {
+  console.log("✅ Product পেজ সফলভাবে লোড হয়েছে।");
+});
+
+// Filter/Search functionality
+const searchInput = document.getElementById("searchInput");
+const productCards = document.querySelectorAll(".product-card");
+
+if (searchInput) {
+  searchInput.addEventListener("input", function () {
+    const searchValue = this.value.toLowerCase();
+
+    productCards.forEach(card => {
+      const title = card.querySelector(".card-title").textContent.toLowerCase();
+      const description = card.querySelector(".card-text").textContent.toLowerCase();
+
+      if (title.includes(searchValue) || description.includes(searchValue)) {
+        card.style.display = "block";
+      } else {
+        card.style.display = "none";
+      }
+    });
+  });
+}
+
+  </script>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

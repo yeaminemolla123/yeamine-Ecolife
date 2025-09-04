@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EcoLife - টেকসই জীবনযাপন</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="icon" type="image/x-icon" href="header image.png" class="titleimage">
+  <style>
+    .welcome-banner {
+      background: #2a7a2a;
+      color: white;
+      padding: 60px 15px;
+      text-align: center;
+    }
+    .welcome-banner h2 {
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+    .welcome-banner p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+    .product-card img {
+      height: 180px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+    .testimonial-card {
+      background-color: #d8ecd8;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    footer {
+      background-color: #2a7a2a;
+      color: white;
+      padding: 15px 0;
+      text-align: center;
+    }
+    .footer_color{
+        color: #000000;
+        font-weight: bold;
+    }
+
+    .btn:hover{
+    transition-delay: 0,1s;
+      box-shadow:  
+    0 0 10px rgb(2, 240, 208),
+    0 0 20px rgb(2, 240, 208),
+    0 0 40px rgb(2, 240, 208),
+    0 0 80px rgb(2, 240, 208);
+       }
+ 
+       /* .card{
+transition: 0.5s ease;
+cursor: pointer;
+padding: 10px;
+       }
+       .row:hover > :not(:hover)
+       {
+        transform: scale(1.1);
+       } */
+ 
+   </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="">
+        <img src="header image.png" alt="EcoLife লোগো" width="40" height="40" />
+          EcoLife
+      </a>
+      <button
+        class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+ aria-controls="navbarNav"
+   aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="index.html">হোম</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">আমাদের সম্পর্কে</a></li>
+          <li class="nav-item"><a class="nav-link" href="product.html">পণ্যসমূহ</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">ব্লগ</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact is.html">যোগাযোগ</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Welcome Banner -->
+  <section class="welcome-banner">
+    <div class="container">
+      <h2>পরিবেশ বান্ধব, টেকসই জীবনযাপনের জন্য আপনার সেরা সঙ্গী</h2>
+      <p>EcoLife নিয়ে আসছে সর্বোত্তম টেকসই পণ্য ও পরিবেশ সচেতনতা</p>
+      <a href="product.html" class="btn btn-light btn-lg me-3">Shop Now</a>
+      <a href="about.html" class="btn btn-outline-light btn-lg">Learn More</a>
+    </div>
+  </section>
+
+  <!-- Introduction -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-success mb-4">EcoLife এর পরিচিতি ও মিশন</h2>
+      <p class="lead">
+        EcoLife একটি স্টার্টআপ যা টেকসই ও পরিবেশ বান্ধব পণ্য সরবরাহ করে। আমাদের লক্ষ্য হলো সবার জীবনে পরিবেশ সচেতনতা বৃদ্ধি এবং টেকসই জীবনের জন্য সহজ পণ্য সরবরাহ করা।
+      </p>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="max py-5 bg-light">
+    <div class="container">
+      <h2 class="text-success mb-4 text-center">নির্বাচিত টেকসই পণ্যসমূহ</h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4">
+          <div class="card product-card shadow-sm">
+            <img src=" https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSri4prSM9fa1nXtJLbnC79qHusZGXWEHgU6PS5w7bZlxkvaPpcG4fww5QywZqj4bjkO4&usqp=CAU" class="card-img-top" alt="বাঁশের স্ট্র" />
+            <div class="card-body">
+              <h5 class="card-title text-success">বাঁশের স্ট্র</h5>
+              <p class="card-text">পরিবেশ বান্ধব এবং পুনঃব্যবহারযোগ্য বাঁশের স্ট্র।</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card product-card shadow-sm">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCsNDHSKDnPFuvk2ImCTj0gM8c6IfN6EaXZw&s" class="card-img-top" alt="পুনঃব্যবহারযোগ্য ব্যাগ" />
+            <div class="card-body">
+              <h5 class="card-title text-success">পুনঃব্যবহারযোগ্য ব্যাগ</h5>
+              <p class="card-text">দৈনন্দিন ব্যবহারের জন্য পরিবেশ বান্ধব ব্যাগ।</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card product-card shadow-sm">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsgB4e_FJDR1jGJ00Y5d_9PKv6kcGET9ucmA&s" class="card-img-top" alt="সোয়াবিন মোমের মোমবাতি" />
+            <div class="card-body">
+              <h5 class="card-title text-success">সোয়াবিন মোমের মোমবাতি</h5>
+              <p class="card-text">প্রাকৃতিক উপাদানে তৈরি পরিবেশ বান্ধব মোমবাতি।</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-success mb-4 text-center">গ্রাহকদের মতামত</h2>
+      <div class="row justify-content-center g-4">
+        <div class="col-md-4">
+          <div class="testimonial-card shadow-sm">
+            <p>"EcoLife এর পণ্য সত্যিই অসাধারণ। আমি আমার জীবনে পরিবেশ সচেতনতা আনতে পেরেছি।"</p>
+            <h5 class="text-success mt-3">— রিনা রহমান</h5>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testimonial-card shadow-sm">
+            <p>"বাঁশের স্ট্রগুলো খুবই ভালো মানের এবং ব্যবহারে সহজ। আমি অনেক খুশি।"</p>
+            <h5 class="text-success mt-3">— তানভীর ইসলাম</h5>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testimonial-card shadow-sm">
+            <p>"এই কোম্পানির মোমবাতি আমার বাড়িকে আরো পরিবেশবান্ধব করেছে।"</p>
+            <h5 class="text-success mt-3">— মায়া সরকার</h5>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="py-5 bg-success text-white text-center">
+    <div class="container">
+      <h2>আজই শুরু করুন টেকসই জীবনযাপন</h2>
+      <p class="mb-4 fs-5">আমাদের পরিবেশ বান্ধব পণ্য কিনে আপনার জীবনকে আরও সুন্দর করুন।</p>
+      <a href="product.html" class="btn btn-light btn-lg me-3">Shop Now</a>
+      <a href="contact is.html" class="btn btn-outline-light btn-lg">Contact Us</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2024 EcoLife. সকল অধিকার সংরক্ষিত।</p>
+  </footer>
+      <footer style="  background: linear-gradient(to bottom right, #29b634, #ebe8e9); padding: 30px; text-align: center;">
+  <h3>    It's a wonderfull EcoLife page in bd</h3><br>
+  <p class="footer_color"> 📧Email:<a href="">yeaminemolla64@gmail.com</a> | 📞 Phone: +880-1719636528</p>
+  <div style="margin: 15px 0;">
+    <a href="https://www.facebook.com/profile.php?id=100090931827453" style="color: white; margin: 0 10px;">Facebook</a>
+    <a href="https://www.instagram.com/yeaminemolla5/" style="color: white; margin: 0 10px;">Instagram</a>
+    <a href="https://www.youtube.com/channel/UCNQ4dwCRkjVohHeWlMw4MZA" style="color: white; margin: 0 10px;">YouTube</a>
+  </div>
+  <form>
+    <input type="email" placeholder="Subscribe to our newsletter" required style="padding: 8px; width: 250px;" />
+    <button type="submit" style="padding: 8px 16px; background: #00b894; border: none; color: white;">Subscribe</button>
+  </form>
+  <p style="margin-top: 20px;">&copy; 2025 Study Hub. All rights reserved.</p>
+      &copy; 2025 OneSidedLove | Designed with 💔 by Yramine Molla 
+</footer>
+
+<script>
+    // Scroll to Top Button (Optional)
+const scrollTopBtn = document.createElement('button');
+scrollTopBtn.textContent = '↑';
+scrollTopBtn.style.position = 'fixed';
+scrollTopBtn.style.bottom = '30px';
+scrollTopBtn.style.right = '30px';
+scrollTopBtn.style.background = '#2a7a2a';
+scrollTopBtn.style.color = 'white';
+scrollTopBtn.style.border = 'none';
+scrollTopBtn.style.padding = '10px 15px';
+scrollTopBtn.style.borderRadius = '5px';
+scrollTopBtn.style.display = 'none';
+scrollTopBtn.style.zIndex = '1000';
+scrollTopBtn.style.cursor = 'pointer';
+document.body.appendChild(scrollTopBtn);
+
+scrollTopBtn.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 300) {
+    scrollTopBtn.style.display = 'block';
+  } else {
+    scrollTopBtn.style.display = 'none';
+  }
+});
+
+// Alert on Shop Now click
+document.addEventListener('DOMContentLoaded', function () {
+  const shopButtons = document.querySelectorAll('a[href="products.html"]');
+  shopButtons.forEach(button => {
+    button.addEventListener('click', function (e) {
+      alert('পণ্য পেজে যাচ্ছেন...');
+    });
+  });
+});
+
+</script>
+
+  <!-- Bootstrap JS Bundle CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
